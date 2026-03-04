@@ -1,6 +1,6 @@
 # Web Security Labs
 
-This repository contains notes from my practice while testing vulnerable web applications.
+Practice notes from vulnerable web applications and security labs.
 
 ## Platforms Practiced
 
